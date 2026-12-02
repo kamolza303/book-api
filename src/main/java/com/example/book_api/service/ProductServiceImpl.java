@@ -18,7 +18,6 @@ public class ProductServiceImpl implements ProductService{
 
     @Override
     public List<Product> getAllProducts() {
-        System.out.println("test git");
         return productsRepository.findAll();
     }
 
